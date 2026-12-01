@@ -20,7 +20,7 @@
 ### <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Developer.gif" width="45" /> About Me:
 - 🏦 I'm a Software Developer and Software Tester from Malaysia
       <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
-- 📝 I am casually research for: SAP, AI Agentic and Linux
+- 📝 I am casually research for: SAP, AI Agentic, Security and Linux
 - 💻 I use for project: **.html**, **.java**, **.css**,  **.sql**, **.C++**
 - 📖 I am currently reading webtoon **Roommates** by Soori Boo
 - 👯 We can connect to learning Korean and Thai language
@@ -30,7 +30,7 @@
 
 <p align="center">
       <a href="https://skillicons.dev">
-            <img src="https://skillicons.dev/icons?i=java,py,spring,nodejs,git,kubernetes,elasticsearch,azure,aws,docker,mysql,mongodb" />
+            <img src="https://skillicons.dev/icons?i=java,py,nodejs,git,elasticsearch,azure,mysql,pgadmin4,katalon" />
       </a>
 </p>
 <!--
